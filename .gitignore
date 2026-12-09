@@ -1,0 +1,21 @@
+# Python environments and caches
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.pytest_cache/
+# Local secrets
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+# Generated Docker documentation data
+/docs-main/
+/docs_dataset.csv
+/docs_metadata.csv
+# Operating system and editor files
+.DS_Store
+._*
+.vscode/
+.idea/
